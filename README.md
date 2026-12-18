@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Xero Send Invoices](https://xero.com)**  
-
-  Cloud accounting and invoicing platform offering customizable online invoices, real-time client view tracking, automated payment reminders, PEPPOL e-invoicing, and one-click online payments.
-
-
-
-- **[FreshBooks](https://freshbooks.com)**  
-
-  Client-focused invoicing and accounting SaaS designed for service businesses and freelancers with automated recurring billing, time-to-invoice conversion, client portals, and late-fee reminders.
-
-
-
-- **[QuickBooks Online Invoicing](https://intuit.com)**  
-
-  Widely adopted small-business financial suite featuring branded invoice delivery, embedded ACH/card payment links, progress invoicing, and automated tax calculations.
-
-
-
-- **[Wave Invoicing](https://waveapps.com)**  
-
-  Streamlined cloud invoicing and bookkeeping platform enabling sole proprietors and micro-businesses to create, send, and track recurring invoices with integrated online payments.
-
-
-
-- **[Zoho Invoice](https://zoho.com)**  
-
-  Feature-rich online invoicing solution offering multi-currency billing, customer self-service portals, automated payment reminders, and built-in e-invoicing compliance (including GST/IRP).
-
-
-
-- **[Invoice Ninja (Hosted Cloud)](https://invoiceninja.com)**  
-
-  Cloud-hosted deployment of the popular invoicing suite providing white-label client portals, Kanban project/task billing, 40+ payment gateway integrations, and automated dunning workflows.
-
-
-
-- **[Stripe Invoicing](https://stripe.com)**  
-
-  Global API-first and no-code invoicing platform supporting hosted invoice pages, Smart Retries, localized payment methods, automatic tax collection, and PDF/e-invoice delivery.
-
-
-
-- **[PandaDoc](https://pandadoc.com)**  
-
-  Proposal, contract, and digital billing platform allowing sales and service teams to send interactive quotes that convert seamlessly into signed agreements and paid invoices.
-
-
-
-- **[BILL (formerly Bill.com)](https://bill.com)**  
-
-  Automated Accounts Receivable (AR) and Accounts Payable (AP) network streamlining digital invoice delivery, approval routing, and ACH/wire/virtual card settlement.
-
-
-
-- **[Melio](https://meliopayments.com)**  
-
-  B2B payment and digital invoice delivery platform simplifying accounts receivable and payable with branded payment request links, ACH transfers, and QuickBooks/Xero sync.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[QuickBooks Online Invoicing](https://intuit.com)** | Widely adopted small-business financial suite featuring branded invoice delivery, embedded ACH/card payment links, progress invoicing, and automated tax calculations. | **$38/mo** (Simple Start; 1 user) | **Free forever** (`QuickBooks Free`: 1 user, basic income/expense tracking & a few invoices) + **30-day free trial** on paid plans (credit card required). | **~$150B–$180B+ market cap** (Intuit; $21.45B annual revenue) |
+| **[Stripe Invoicing](https://stripe.com)** | Global API-first and no-code invoicing platform supporting hosted invoice pages, Smart Retries, localized payment methods, automatic tax collection, and PDF/e-invoice delivery. | **0.4% per paid invoice** (Starter; + standard card/payment processing fees) | **No free tier or trial** for paid invoices; creating, drafting, and sending invoices is free, and the 0.4% fee applies only when an invoice is paid. | **$159B valuation** ($6.8B annual revenue) |
+| **[Xero Send Invoices](https://xero.com)** | Cloud accounting and invoicing platform offering customizable online invoices, real-time client view tracking, automated payment reminders, PEPPOL e-invoicing, and one-click online payments. | **$20–$32/mo** (Early/Starter; regional variations) | **30-day free trial** (full access, no credit card required; account becomes read-only after trial unless subscribed). | **~$10B–$15B+ market cap** (ASX: XRO) |
+| **[Zoho Invoice](https://zoho.com)** | Feature-rich online invoicing solution offering multi-currency billing, customer self-service portals, automated payment reminders, and built-in e-invoicing compliance (including GST/IRP). | **$0/mo** (Completely free) | **Free forever** (capped at 500 invoices/year, 2 users, 3 projects, and includes "Powered by Zoho Invoice" branding). | **~$12B–$14B+ est. valuation** (~$1.5B annual revenue) |
+| **[BILL (formerly Bill.com)](https://bill.com)** | Automated Accounts Receivable (AR) and Accounts Payable (AP) network streamlining digital invoice delivery, approval routing, and ACH/wire/virtual card settlement. | **$29–$45+/user/mo** (AP/AR Essentials/Team; + transaction fees) | **Free forever** for Spend & Expense ($0/user/mo) + **30-day free trial** for core AP/AR software plans. | **Multi-billion market cap** (NYSE: BILL; ~$1.65B annual revenue) |
+| **[Melio](https://meliopayments.com)** | B2B payment and digital invoice delivery platform simplifying accounts receivable and payable with branded payment request links, ACH transfers, and QuickBooks/Xero sync. | **$25/user/mo** (Core plan) | **Free forever** (`Go` plan: 1 user, 5 free ACH transfers/mo then $0.50 each, 10 lifetime QuickBooks/Xero syncs). | **$2.5B acquisition** by Xero (~$153M–$187M ARR) |
+| **[FreshBooks](https://freshbooks.com)** | Client-focused invoicing and accounting SaaS designed for service businesses and freelancers with automated recurring billing, time-to-invoice conversion, client portals, and late-fee reminders. | **$23/mo** (Lite; 1 user, up to 5 billable clients) | **30-day free trial** on all standard plans (no credit card required upfront; no permanently free tier). | **$1B valuation** (~$55M–$80M+ ARR) |
+| **[PandaDoc](https://pandadoc.com)** | Proposal, contract, and digital billing platform allowing sales and service teams to send interactive quotes that convert seamlessly into signed agreements and paid invoices. | **$19/seat/mo** billed annually (~$35/mo monthly; Starter) | **Free forever** (5 documents/mo, 2 recipients/document, 5 templates) + **14-day free trial** on paid plans (no credit card required). | **$1B valuation** (~$100M ARR) |
+| **[Wave Invoicing](https://waveapps.com)** | Streamlined cloud invoicing and bookkeeping platform enabling sole proprietors and micro-businesses to create, send, and track recurring invoices with integrated online payments. | **$19/mo** (Pro; ~$190/yr) | **Free forever** (`Starter` plan: unlimited invoices, bills, & customers; no auto bank feeds, no receipt OCR, no auto payment reminders). | **H&R Block subsidiary** (acquired 2019; private) |
+| **[Invoice Ninja (Hosted Cloud)](https://invoiceninja.com)** | Cloud-hosted deployment of the popular invoicing suite providing white-label client portals, Kanban project/task billing, 40+ payment gateway integrations, and automated dunning workflows. | **$14/mo** (Ninja Pro; $140/yr) | **Free forever** (hosted cloud capped at 5 clients, 1 user, 4 templates, with "Created by Invoice Ninja" branding; unlimited if self-hosted). | **Bootstrapped / private LLC** (undisclosed) |
 
 
 
