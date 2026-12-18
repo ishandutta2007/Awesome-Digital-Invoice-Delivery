@@ -1,6 +1,16 @@
-# Awesome-Digital-Invoice-Delivery
+﻿<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Digital Invoice Delivery — Automated E-Invoicing, Client Billing Portals & PEPPOL/UBL Compliance" width="100%"/>
+</p>
 
-## Top Digital Invoice Delivery Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Digital-Invoice-Delivery/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🧾 Awesome Digital Invoice Delivery
+
+## 🌐 Top Digital Invoice Delivery & E-Invoicing Ecosystem
 
 
 
@@ -28,19 +38,19 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [💼 SaaS / Hosted Platforms](#-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global **e-invoicing and digital invoice delivery market** is valued at approximately **$10.7 billion to $21.5 billion** (2025–2026) and is expanding rapidly at a **14.7% to 28%+ CAGR**, driven by worldwide government Continuous Transaction Control (CTC) mandates (such as Europe's ViDA) and open interoperability networks like **PEPPOL**. Structurally, the market exhibits a **hybrid dynamic**: it is **locally fragmented** across hundreds of regional compliance and SME invoicing vendors due to country-specific tax laws, yet **moderately concentrated** at the global enterprise tier among major spend-management and ERP networks.
 
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## 💼 SaaS / Hosted Platforms
 
 | Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,140 +67,73 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
+*Sorted by GitHub star count (descending). Click any star badge to view the repository's stargazers.*
 
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+  Workflow automation platform used to connect time-tracking tools, CRMs, and invoicing engines to automatically generate and email invoices on milestone completion.
 
-- **[Invoice Ninja](https://github.com)**  
+- **[Novu](https://github.com/novuhq/novu)** [![GitHub stars](https://img.shields.io/github/stars/novuhq/novu?style=social&color=white)](https://github.com/novuhq/novu/stargazers)  
+  Open-source notification infrastructure platform for orchestrating multi-channel invoice delivery and payment reminders across email, SMS, and WhatsApp.
 
-  Flagship open-source invoicing, quoting, expense tracking, and time-billing platform built with Laravel and Flutter featuring a full client portal, recurring invoices, and 40+ payment gateways.
+- **[ERPNext (Frappe)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+  Full-featured open-source ERP and accounting suite with built-in sales invoicing, recurring billing, payment gateway integrations, and regional tax/e-invoicing compliance.
 
+- **[Listmonk](https://github.com/knadh/listmonk)** [![GitHub stars](https://img.shields.io/github/stars/knadh/listmonk?style=social&color=white)](https://github.com/knadh/listmonk/stargazers)  
+  High-performance self-hosted newsletter and transactional email manager built in Go, useful for automated billing announcements and statement runs.
 
+- **[Postal](https://github.com/postalserver/postal)** [![GitHub stars](https://img.shields.io/github/stars/postalserver/postal?style=social&color=white)](https://github.com/postalserver/postal/stargazers)  
+  Complete, self-hosted open-source mail delivery server (SendGrid/Postmark alternative) with webhook tracking for verifying digital invoice email delivery and opens.
 
-- **[Crater](https://github.com)**  
+- **[Hyperswitch (Juspay)](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+  Open-source payments switch written in Rust providing unified payment links and multi-processor routing to embed into self-hosted invoicing systems.
 
-  Modern, self-hosted open-source invoicing application for freelancers and small businesses built with Laravel, Vue, and React Native with customizable PDF templates and payment tracking.
-
-
-
-- **[InvoicePlane](https://github.com)**  
-
-  Mature, self-hosted open-source application for managing quotes, invoices, clients, and payments with customizable HTML/PDF templates and online payment links.
-
-
-
-- **[Kill Bill](https://github.com)**  
-
-  Enterprise-grade open-source subscription billing and payments platform offering automated invoice generation, usage-based metering, dunning state machines, and multi-currency support.
-
-
-
-- **[Lago](https://github.com)**  
-
-  Open-source metering and usage-based billing API designed as a self-hosted Stripe Billing alternative with automated PDF invoice generation, tax rules, and webhook delivery.
-
-
-
-- **[SolidInvoice](https://github.com)**  
-
-  Simple, clean, open-source invoicing solution built on Symfony and PHP featuring client management, recurring billing, quotes, and Stripe/PayPal payment integrations.
-
-
-
-- **[Kimai](https://github.com)**  
-
-  Open-source web-based time-tracking platform with a built-in invoice generator that turns tracked project hours and expenses directly into branded PDF/DOCX/ODS invoices.
-
-
-
-- **[Akaunting](https://github.com)**  
-
-  Free, open-source online accounting and invoicing software featuring a client portal, shareable invoice links, recurring billing, and multi-currency support.
-
-
-
-- **[ERPNext (Frappe Invoicing & E-Invoicing)](https://github.com)**  
-
-  Comprehensive open-source ERP featuring full sales/purchase invoicing, automated email delivery, payment gateways, and regional e-invoicing compliance (PEPPOL, India GST IRN, ZATCA).
-
-
-
-- **[Odoo Community Edition (Invoicing)](https://github.com)**  
-
-  Modular open-source business suite providing customer portal invoice delivery, online payment links, batch invoicing, and standard EDI/UBL electronic invoice formats.
-
-
-
-- **[Dolibarr ERP & CRM](https://github.com)**  
-
-  Lightweight open-source ERP and billing system supporting customer proposals, automated PDF invoice generation, email delivery, and Stripe/PayPal payment links.
-
-
-
-- **[BTCPay Server](https://github.com)**  
-
-  Self-hosted, open-source payment processor and digital invoice delivery platform enabling merchants and freelancers to issue and settle Bitcoin and Lightning invoices with zero third-party fees.
-
-
-
-- **[Siwapp](https://github.com)**  
-
-  Clean, open-source web application for managing and sending invoices and recurring billing templates via email and PDF exports.
-
-
-
-- **[Invoicify (`invoicify` / `invoice-generator`)](https://github.com)**  
-
-  Lightweight open-source web-based invoice generator designed for instant browser-side PDF invoice creation without heavy database setup.
-
-
-
-- **[Mustangproject (ZUGFeRD / Factur-X E-Invoicing)](https://github.com)**  
-
-  Leading open-source Java library and CLI for reading, writing, and validating hybrid PDF/A-3 + XML electronic invoices compliant with European EN 16931, ZUGFeRD, and Factur-X standards.
-
-
-
-- **[phive / UBL & PEPPOL BIS Validator (`ph-schematron` / `peppol-commons`)](https://github.com)**  
-
-  Comprehensive open-source Java libraries for generating, validating, and transmitting standardized PEPPOL BIS Billing 3.0 and OASIS UBL electronic invoices.
-
-
-
-- **[BillRun](https://github.com)**  
-
-  High-throughput open-source billing engine engineered for telecoms, SaaS, and utilities to process usage records, generate itemized invoices, and manage payment cycles.
-
-
-
-- **[Freeside](https://github.com)**  
-
-  Battle-tested open-source billing, ticketing, and provisioning system automating recurring invoice delivery and credit card/ACH batch processing.
-
-
-
-- **[WeasyPrint](https://github.com)**  
-
-  Open-source HTML/CSS-to-PDF rendering engine widely used by developers to build pixel-perfect, programmatic invoice PDF pipelines with embedded QR payment codes.
-
-
-
-- **[Gotenberg](https://github.com)**  
-
+- **[Gotenberg](https://github.com/gotenberg/gotenberg)** [![GitHub stars](https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white)](https://github.com/gotenberg/gotenberg/stargazers)  
   Docker-powered, stateless open-source API microservice converting HTML, Markdown, and Office templates into high-resolution PDF invoices at scale.
 
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+  Flagship open-source invoicing, quoting, expense tracking, and time-billing platform built with Laravel and Flutter featuring a full client portal, recurring invoices, and 40+ payment gateways.
 
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+  Free, open-source online accounting and invoicing software for small businesses and freelancers with client portals, recurring invoices, and multi-currency support.
 
-### Additional Strong Open-Source Options
+- **[WeasyPrint](https://github.com/Kozea/WeasyPrint)** [![GitHub stars](https://img.shields.io/github/stars/Kozea/WeasyPrint?style=social&color=white)](https://github.com/Kozea/WeasyPrint/stargazers)  
+  Open-source HTML/CSS-to-PDF rendering engine widely used by developers to build pixel-perfect, programmatic invoice PDF pipelines with embedded QR payment codes.
 
+- **[Lago](https://github.com/getlago/lago)** [![GitHub stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
+  Open-source metering and usage-based billing API designed as a self-hosted Stripe Billing alternative with automated PDF invoice generation, tax rules, and webhook delivery.
 
+- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+  Enterprise-grade open-source subscription billing and payments platform offering automated invoice generation, usage-based metering, dunning state machines, and multi-currency support.
 
-- **[Papercups / Postal](https://github.com)** — Complete, self-hosted open-source mail delivery server (SendGrid/Postmark alternative) with webhook tracking for verifying digital invoice email delivery and opens.
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+  Open-source web-based time-tracking platform with a built-in invoice generator that turns tracked project hours and expenses directly into branded PDF/DOCX/ODS invoices.
 
-- **[Novu](https://github.com)** — Open-source notification infrastructure platform for orchestrating multi-channel invoice delivery and payment reminders across email, SMS, and WhatsApp.
+- **[Crater](https://github.com/crater-invoice/crater)** [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
+  Modern, self-hosted open-source invoicing application for freelancers and small businesses built with Laravel, Vue, and React Native with customizable PDF templates and payment tracking.
 
-- **[Hyperswitch (Juspay)](https://github.com)** — Open-source payments switch written in Rust providing unified payment links and multi-processor routing to embed into self-hosted invoicing systems.
+- **[InvoicePlane](https://github.com/InvoicePlane/InvoicePlane)** [![GitHub stars](https://img.shields.io/github/stars/InvoicePlane/InvoicePlane?style=social&color=white)](https://github.com/InvoicePlane/InvoicePlane/stargazers)  
+  Mature, self-hosted open-source application for managing quotes, invoices, clients, and payments with customizable HTML/PDF templates and online payment links.
 
-- **[Listmonk](https://github.com)** — High-performance self-hosted newsletter and transactional email manager built in Go, useful for automated billing announcements and statement runs.
+- **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers)  
+  Simple, clean, open-source invoicing solution built on Symfony and PHP featuring client management, recurring billing, quotes, and Stripe/PayPal payment integrations.
 
-- **[n8n](https://github.com)** — Workflow automation platform used to connect time-tracking tools, CRMs, and invoicing engines to automatically generate and email invoices on milestone completion.
+- **[Mustangproject (ZUGFeRD / Factur-X E-Invoicing)](https://github.com/ZUGFeRD/mustangproject)** [![GitHub stars](https://img.shields.io/github/stars/ZUGFeRD/mustangproject?style=social&color=white)](https://github.com/ZUGFeRD/mustangproject/stargazers)  
+  Leading open-source Java library and CLI for reading, writing, and validating hybrid PDF/A-3 + XML electronic invoices compliant with European EN 16931, ZUGFeRD, and Factur-X standards.
+
+- **[phive / UBL & PEPPOL BIS Validator](https://github.com/phax/phive)** [![GitHub stars](https://img.shields.io/github/stars/phax/phive?style=social&color=white)](https://github.com/phax/phive/stargazers)  
+  Comprehensive open-source Java libraries for generating, validating, and transmitting standardized PEPPOL BIS Billing 3.0 and OASIS UBL electronic invoices.
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Digital-Invoice-Delivery&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Digital-Invoice-Delivery&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out **Awesome Digital Invoice Delivery**! 🙏 If you found this curated list helpful:
+
+- ⭐ **Star** this repository to bookmark it
+- 🍴 **Fork** it to customize or contribute
+- 📢 **Share** it with your team or community
+- ☕ **Buy me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
