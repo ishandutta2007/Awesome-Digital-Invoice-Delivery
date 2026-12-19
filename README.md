@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <img src="assets/banner.svg" alt="Awesome Digital Invoice Delivery — Automated E-Invoicing, Client Billing Portals & PEPPOL/UBL Compliance" width="100%"/>
 </p>
 
@@ -69,60 +69,60 @@ The global **e-invoicing and digital invoice delivery market** is valued at appr
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending). Click any star badge to view the repository's stargazers.*
+*Sorted by GitHub Stars_Count (descending). Click any Stars_Badge to view the repository's stargazers.*
 
-- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Workflow automation platform used to connect time-tracking tools, CRMs, and invoicing engines to automatically generate and email invoices on milestone completion.
 
-- **[Novu](https://github.com/novuhq/novu)** [![GitHub stars](https://img.shields.io/github/stars/novuhq/novu?style=social&color=white)](https://github.com/novuhq/novu/stargazers)  
+- **[Novu](https://github.com/novuhq/novu)** [![GitHub_Stars](https://img.shields.io/github/stars/novuhq/novu?style=social&color=white)](https://github.com/novuhq/novu/stargazers)  
   Open-source notification infrastructure platform for orchestrating multi-channel invoice delivery and payment reminders across email, SMS, and WhatsApp.
 
-- **[ERPNext (Frappe)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (Frappe)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Full-featured open-source ERP and accounting suite with built-in sales invoicing, recurring billing, payment gateway integrations, and regional tax/e-invoicing compliance.
 
-- **[Listmonk](https://github.com/knadh/listmonk)** [![GitHub stars](https://img.shields.io/github/stars/knadh/listmonk?style=social&color=white)](https://github.com/knadh/listmonk/stargazers)  
+- **[Listmonk](https://github.com/knadh/listmonk)** [![GitHub_Stars](https://img.shields.io/github/stars/knadh/listmonk?style=social&color=white)](https://github.com/knadh/listmonk/stargazers)  
   High-performance self-hosted newsletter and transactional email manager built in Go, useful for automated billing announcements and statement runs.
 
-- **[Postal](https://github.com/postalserver/postal)** [![GitHub stars](https://img.shields.io/github/stars/postalserver/postal?style=social&color=white)](https://github.com/postalserver/postal/stargazers)  
+- **[Postal](https://github.com/postalserver/postal)** [![GitHub_Stars](https://img.shields.io/github/stars/postalserver/postal?style=social&color=white)](https://github.com/postalserver/postal/stargazers)  
   Complete, self-hosted open-source mail delivery server (SendGrid/Postmark alternative) with webhook tracking for verifying digital invoice email delivery and opens.
 
-- **[Hyperswitch (Juspay)](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+- **[Hyperswitch (Juspay)](https://github.com/juspay/hyperswitch)** [![GitHub_Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
   Open-source payments switch written in Rust providing unified payment links and multi-processor routing to embed into self-hosted invoicing systems.
 
-- **[Gotenberg](https://github.com/gotenberg/gotenberg)** [![GitHub stars](https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white)](https://github.com/gotenberg/gotenberg/stargazers)  
+- **[Gotenberg](https://github.com/gotenberg/gotenberg)** [![GitHub_Stars](https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white)](https://github.com/gotenberg/gotenberg/stargazers)  
   Docker-powered, stateless open-source API microservice converting HTML, Markdown, and Office templates into high-resolution PDF invoices at scale.
 
-- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   Flagship open-source invoicing, quoting, expense tracking, and time-billing platform built with Laravel and Flutter featuring a full client portal, recurring invoices, and 40+ payment gateways.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Free, open-source online accounting and invoicing software for small businesses and freelancers with client portals, recurring invoices, and multi-currency support.
 
-- **[WeasyPrint](https://github.com/Kozea/WeasyPrint)** [![GitHub stars](https://img.shields.io/github/stars/Kozea/WeasyPrint?style=social&color=white)](https://github.com/Kozea/WeasyPrint/stargazers)  
+- **[WeasyPrint](https://github.com/Kozea/WeasyPrint)** [![GitHub_Stars](https://img.shields.io/github/stars/Kozea/WeasyPrint?style=social&color=white)](https://github.com/Kozea/WeasyPrint/stargazers)  
   Open-source HTML/CSS-to-PDF rendering engine widely used by developers to build pixel-perfect, programmatic invoice PDF pipelines with embedded QR payment codes.
 
-- **[Lago](https://github.com/getlago/lago)** [![GitHub stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
+- **[Lago](https://github.com/getlago/lago)** [![GitHub_Stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
   Open-source metering and usage-based billing API designed as a self-hosted Stripe Billing alternative with automated PDF invoice generation, tax rules, and webhook delivery.
 
-- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Enterprise-grade open-source subscription billing and payments platform offering automated invoice generation, usage-based metering, dunning state machines, and multi-currency support.
 
-- **[Kimai](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   Open-source web-based time-tracking platform with a built-in invoice generator that turns tracked project hours and expenses directly into branded PDF/DOCX/ODS invoices.
 
-- **[Crater](https://github.com/crater-invoice/crater)** [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
+- **[Crater](https://github.com/crater-invoice/crater)** [![GitHub_Stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
   Modern, self-hosted open-source invoicing application for freelancers and small businesses built with Laravel, Vue, and React Native with customizable PDF templates and payment tracking.
 
-- **[InvoicePlane](https://github.com/InvoicePlane/InvoicePlane)** [![GitHub stars](https://img.shields.io/github/stars/InvoicePlane/InvoicePlane?style=social&color=white)](https://github.com/InvoicePlane/InvoicePlane/stargazers)  
+- **[InvoicePlane](https://github.com/InvoicePlane/InvoicePlane)** [![GitHub_Stars](https://img.shields.io/github/stars/InvoicePlane/InvoicePlane?style=social&color=white)](https://github.com/InvoicePlane/InvoicePlane/stargazers)  
   Mature, self-hosted open-source application for managing quotes, invoices, clients, and payments with customizable HTML/PDF templates and online payment links.
 
-- **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers)  
+- **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** [![GitHub_Stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers)  
   Simple, clean, open-source invoicing solution built on Symfony and PHP featuring client management, recurring billing, quotes, and Stripe/PayPal payment integrations.
 
-- **[Mustangproject (ZUGFeRD / Factur-X E-Invoicing)](https://github.com/ZUGFeRD/mustangproject)** [![GitHub stars](https://img.shields.io/github/stars/ZUGFeRD/mustangproject?style=social&color=white)](https://github.com/ZUGFeRD/mustangproject/stargazers)  
+- **[Mustangproject (ZUGFeRD / Factur-X E-Invoicing)](https://github.com/ZUGFeRD/mustangproject)** [![GitHub_Stars](https://img.shields.io/github/stars/ZUGFeRD/mustangproject?style=social&color=white)](https://github.com/ZUGFeRD/mustangproject/stargazers)  
   Leading open-source Java library and CLI for reading, writing, and validating hybrid PDF/A-3 + XML electronic invoices compliant with European EN 16931, ZUGFeRD, and Factur-X standards.
 
-- **[phive / UBL & PEPPOL BIS Validator](https://github.com/phax/phive)** [![GitHub stars](https://img.shields.io/github/stars/phax/phive?style=social&color=white)](https://github.com/phax/phive/stargazers)  
+- **[phive / UBL & PEPPOL BIS Validator](https://github.com/phax/phive)** [![GitHub_Stars](https://img.shields.io/github/stars/phax/phive?style=social&color=white)](https://github.com/phax/phive/stargazers)  
   Comprehensive open-source Java libraries for generating, validating, and transmitting standardized PEPPOL BIS Billing 3.0 and OASIS UBL electronic invoices.
 
 ## ⭐ Star History
